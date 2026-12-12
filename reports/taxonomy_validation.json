@@ -1,0 +1,80 @@
+{
+  "confusion": {
+    "parse_error": {
+      "parse_error": 40
+    },
+    "unknown_identifier": {
+      "unknown_identifier": 29
+    },
+    "wrong_aggregation": {
+      "wrong_aggregation": 23
+    },
+    "wrong_filter": {
+      "wrong_columns": 1,
+      "wrong_filter": 39,
+      "wrong_tables": 1
+    },
+    "wrong_join": {
+      "wrong_join": 11
+    },
+    "wrong_ordering_limit": {
+      "wrong_ordering_limit": 23
+    }
+  },
+  "per_operator": {
+    "change_limit": {
+      "any_hit": 9,
+      "mutants": 9,
+      "primary_hit": 9,
+      "still_correct": 0
+    },
+    "change_literal": {
+      "any_hit": 22,
+      "mutants": 23,
+      "primary_hit": 22,
+      "still_correct": 0
+    },
+    "column_typo": {
+      "any_hit": 29,
+      "mutants": 29,
+      "primary_hit": 29,
+      "still_correct": 0
+    },
+    "count_distinct": {
+      "any_hit": 3,
+      "mutants": 5,
+      "primary_hit": 3,
+      "still_correct": 2
+    },
+    "drop_filter": {
+      "any_hit": 18,
+      "mutants": 27,
+      "primary_hit": 17,
+      "still_correct": 9
+    },
+    "flip_order": {
+      "any_hit": 14,
+      "mutants": 14,
+      "primary_hit": 14,
+      "still_correct": 0
+    },
+    "swap_aggregate": {
+      "any_hit": 20,
+      "mutants": 20,
+      "primary_hit": 20,
+      "still_correct": 0
+    },
+    "truncate": {
+      "any_hit": 40,
+      "mutants": 40,
+      "primary_hit": 40,
+      "still_correct": 0
+    },
+    "wrong_join_key": {
+      "any_hit": 11,
+      "mutants": 11,
+      "primary_hit": 11,
+      "still_correct": 0
+    }
+  }
+}
