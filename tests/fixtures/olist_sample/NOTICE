@@ -1,0 +1,2 @@
+A 1.5% sample of the Olist public dataset (https://github.com/olist/work-at-olist-data),
+cut by scripts/make_fixture.py. Original data: Copyright (c) Olist, MIT License.
