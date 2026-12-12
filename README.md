@@ -166,3 +166,7 @@ reports/                      generated reports and run files
 ## Tech stack
 
 Python · DuckDB · sqlglot · Anthropic Python SDK (Claude Opus 5.5, structured outputs, prompt caching) · pytest · GitHub Actions
+
+## Licence
+
+Code: MIT ([LICENSE](LICENSE)). Data: the Olist public dataset, MIT, credited above; `tests/fixtures/olist_sample/NOTICE` covers the committed sample.
